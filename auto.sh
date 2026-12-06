@@ -11,7 +11,7 @@ yay -S hyprshutdown
 yay -S resources
 yay -S librewolf
 yay -S gnome-keyring
-yay -S gnome-polkit
+yay -S polkit-gnome
 yay -S gnome-disk-utility
 yay -S gnome-text-editor
 yay -S gnome-calendar
