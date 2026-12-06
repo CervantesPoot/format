@@ -10,6 +10,8 @@ yay -S wl-gammarelay-rs
 yay -S hyprshutdown
 yay -S resources
 yay -S librewolf
+yay -S gnome-keyring
+yay -S gnome-polkit
 yay -S gnome-disk-utility
 yay -S gnome-text-editor
 yay -S gnome-calendar
