@@ -28,6 +28,8 @@ yay -S libxml2-legacy
 yay -S openssl-1.1
 yay -S dotnet
 yay -S zed
+yay -S papers
+yay -S file-roller
 yay -S flatpak
 flatpak install flathub com.github.wwmm.easyeffects
 flatpak install flathub com.usebottles.bottles
