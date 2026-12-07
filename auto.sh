@@ -1,6 +1,8 @@
 sudo pacman -S --needed git base-devel && git clone https://aur.archlinux.org/yay-bin.git && cd yay-bin && makepkg -si
 yay -S hyprland
 yay -S xdg-desktop-portal-hyprland
+yay -S xdg-desktop-portal-wlr
+yay -S xdg-desktop-portal-gtk
 yay -S ly
 yay -S nautilus
 yay -S kitty
