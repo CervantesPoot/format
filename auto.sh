@@ -30,6 +30,7 @@ yay -S dotnet
 yay -S zed
 yay -S papers
 yay -S file-roller
+yay -S playerctl
 yay -S flatpak
 flatpak install flathub com.github.wwmm.easyeffects
 flatpak install flathub com.usebottles.bottles
@@ -45,6 +46,7 @@ flatpak install flathub dev.geopjr.Tuba
 flatpak install flathub org.jousse.vincent.Pomodorolm
 flatpak install flathub org.nickvision.tubeconverter
 flatpak install flathub io.github.mpobaschnig.Vaults
+flatpak install flathub io.github.benjamimgois.goverlay
 
 systemctl enable ly@tty2.service
 systemctl disable getty@tty2.service
