@@ -33,6 +33,7 @@ yay -S file-roller
 yay -S playerctl
 yay -S goverlay
 yay -S lact
+yay -S ddcutil
 yay -S flatpak
 flatpak install flathub com.github.wwmm.easyeffects
 flatpak install flathub com.usebottles.bottles
