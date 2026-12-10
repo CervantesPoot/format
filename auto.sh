@@ -34,6 +34,7 @@ yay -S playerctl
 yay -S goverlay
 yay -S lact
 yay -S ddcutil
+yay -S gnome-calculator
 yay -S flatpak
 flatpak install flathub com.github.wwmm.easyeffects
 flatpak install flathub com.usebottles.bottles
